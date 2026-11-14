@@ -1,5 +1,8 @@
-# eyeTech  
+# eyeTech
+
 Real-Time Object Detection & Monocular Depth Estimation for Outdoor Navigation Assistance
+
+> **Repository note:** this public repository currently contains the project documentation. The application source code is not included here.
 
 ## 📌 Overview
 eyeTech is an assistive mobile application designed to enhance environmental awareness for visually impaired users.  
